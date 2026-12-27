@@ -8,6 +8,7 @@ h1{
     border: 2px solid black;
     padding: 10px;
     margin: 40px;
+    border-radius: 20px;
 }
 
 h2{
@@ -15,6 +16,15 @@ h2{
     height: 50px;
     width: 700px;
     border: 5px solid green;
+    padding: 10px;
+    margin: 40px;
+}
+
+p{
+    background-color: lightblue;
+    height: 180px;
+    width: 180px;
+    border: 5px solid red;
     padding: 10px;
     margin: 40px;
 }
