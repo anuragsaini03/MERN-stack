@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+
+.container{
+    width: 200px;
+    height: 200px;
+    background-color: orange;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    box-shadow: 20px 20px 5px 20px blue;
+    /* box-shadow: 10px 10px blue; for inverse */
+    /* box-shadow: 0px 0px 0px 20px blue; spread radius */
+
+}
+
+.sun{
+     width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 10px 10px orange;
+
+}
+
+p{
+     width: 200px;
+    height: 200px;
+    background-color: yellow;
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    overflow: scroll;
+    
+    
+}
